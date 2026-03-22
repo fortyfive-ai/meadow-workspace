@@ -1,0 +1,11 @@
+{
+  "name": "meadow-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Meadow monorepo workspace",
+  "scripts": {
+    "dev": "pnpm -r run dev",
+    "build": "pnpm -r run build"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

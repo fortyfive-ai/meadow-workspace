@@ -1,0 +1,25 @@
+[build]
+  command = "pnpm build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Production: netlify-production branch → meadow.vuer.ai
+[context.netlify-production]
+  command = "pnpm build"
+
+[context.netlify-production.environment]
+  VITE_GRAPHQL_URL = "https://api.meadow.vuer.ai/graphql"
+
+# Staging: netlify-staging branch → staging.meadow.vuer.ai
+[context.netlify-staging]
+  command = "pnpm build"
+
+[context.netlify-staging.environment]
+  VITE_GRAPHQL_URL = "https://api-staging.meadow.vuer.ai/graphql"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

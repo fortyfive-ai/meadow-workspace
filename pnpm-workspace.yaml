@@ -1,0 +1,3 @@
+packages:
+  - 'meadow-server'
+  - 'meadow-app'
